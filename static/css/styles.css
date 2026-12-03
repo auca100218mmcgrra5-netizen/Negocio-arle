@@ -257,8 +257,9 @@ input:focus, select:focus, textarea:focus {
     font-size: 0.85rem;
 }
 
+
 /* =========================================
-   RESPONSIVE (MÓVIL Y TABLET)
+   RESPONSIVE (MÓVIL Y TABLET - ARREGLO DE TABLAS)
    ========================================= */
 @media (max-width: 768px) {
     .navbar {
@@ -276,5 +277,26 @@ input:focus, select:focus, textarea:focus {
         grid-template-columns: repeat(2, 1fr);
         gap: 0.85rem;
     }
+
+    /* Evita que las tarjetas y tablas se salgan de la pantalla del celular */
+    .card {
+        padding: 1rem;
+        overflow-x: auto;
+    }
+
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        min-width: 100%;
+    }
+
+    th, td {
+        padding: 0.65rem 0.5rem;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
 }
+
 
