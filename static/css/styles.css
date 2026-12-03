@@ -3,7 +3,6 @@
    ========================================= */
 :root {
     --color-primary: #2b547e;       /* Azul corporativo del Header */
-    --color-primary-dark: #1e3a5f;
     --color-secondary: #2563eb;     /* Azul brillante para acciones */
     --color-bg: #eef2f6;            /* Fondo gris-azulado claro */
     --color-surface: #ffffff;       /* Blanco puro para tarjetas */
@@ -57,7 +56,7 @@ small { font-size: 0.85rem; color: var(--color-text-muted); }
 }
 
 /* =========================================
-   HEADER Y NAVEGACIÓN (AZUL CORPORATIVO)
+   HEADER Y NAVEGACIÓN
    ========================================= */
 .site-header {
     background: linear-gradient(90deg, var(--color-primary) 0%, #3b6998 100%);
@@ -98,7 +97,7 @@ small { font-size: 0.85rem; color: var(--color-text-muted); }
 }
 
 .nav-links a:not(.btn):hover {
-    opacity: 0.8;
+    opacity: 0.85;
     text-decoration: underline;
 }
 
@@ -109,7 +108,7 @@ small { font-size: 0.85rem; color: var(--color-text-muted); }
 }
 
 /* =========================================
-   TARJETAS GENERALES Y PANEL DE CONTROL (KPIs)
+   TARJETAS Y PANEL DE CONTROL (KPIs)
    ========================================= */
 .card {
     background-color: var(--color-surface);
@@ -120,7 +119,6 @@ small { font-size: 0.85rem; color: var(--color-text-muted); }
     margin-bottom: 1.5rem;
 }
 
-/* Cuadrícula de las 4 tarjetas superiores del Dashboard */
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -135,11 +133,6 @@ small { font-size: 0.85rem; color: var(--color-text-muted); }
     padding: 1.35rem 1rem;
     text-align: center;
     box-shadow: var(--shadow);
-    transition: transform 0.2s;
-}
-
-.stat-card:hover {
-    transform: translateY(-2px);
 }
 
 .stat-number {
@@ -184,7 +177,7 @@ small { font-size: 0.85rem; color: var(--color-text-muted); }
 .btn-secondary { background-color: #64748b; color: #ffffff; }
 
 /* =========================================
-   TABLAS (ESTILO LIMPIO DE TU CAPTURA)
+   TABLAS CRUD
    ========================================= */
 .table-responsive {
     width: 100%;
@@ -279,7 +272,6 @@ input:focus, select:focus, textarea:focus {
         gap: 0.75rem;
     }
 
-    /* En móvil, las 4 tarjetas del Dashboard pasan a 2 columnas */
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 0.85rem;
