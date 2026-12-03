@@ -138,3 +138,23 @@ MAILERS = {
 LOGIN_URL = 'login'
 LOGIN_REDIRECT_URL = 'inicio'
 LOGOUT_REDIRECT_URL = 'inicio'
+
+STATIC_URL = '/static/'
+
+# Le dice a Django dónde está tu carpeta static principal (donde tienes css/styles.css)
+STATICFILES_DIRS = [
+    BASE_DIR / 'static',
+]
+
+# Carpeta donde Render juntará todos los archivos al ejecutar collectstatic
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+
+# Configuración de WhiteNoise para servir los estilos en producción (Django 4.2 / 5.x)
+STORAGES = {
+    "default": {
+        "BACKEND": "django.core.files.storage.FileSystemStorage",
+    },
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+    },
+}
